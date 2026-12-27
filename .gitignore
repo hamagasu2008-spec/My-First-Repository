@@ -11,8 +11,92 @@ Desktop.ini
 
 # Nhật ký và cấu hình riêng
 *.log
-.env
-.env.*
-!.env.example
-*.pem
-*.key
+
+# Video (kể cả phần mở rộng viết hoa)
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[mM]4[vV]
+*.[wW][mM][vV]
+*.[fF][lL][vV]
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
+*.[mM][pP][eE]
+*.3[gG][pP]
+*.3[gG]2
+*.[mM][tT][sS]
+*.[mM]2[tT][sS]
+*.[vV][oO][bB]
+*.[oO][gG][vV]
+*.[mM][xX][fF]
+*.[aA][sS][fF]
+*.[rR][mM][vV][bB]
+*.[hH]264
+*.[hH]265
+*.[hH][eE][vV][cC]
+*.[mM]4[sS]
+*.[fF]4[vV]
+*.[dD][vV]
+# Không chặn *.ts vì có thể là mã TypeScript.
+# Đặt tệp lớn khác trong thư mục này
+large-files/
+
+# Biến môi trường và thông tin đăng nhập
+.[eE][nN][vV]
+.[eE][nN][vV].*
+*.[eE][nN][vV]
+*.[eE][nN][vV].*
+!.[eE][nN][vV].[eE][xX][aA][mM][pP][lL][eE]
+.[eE][nN][vV][rR][cC]
+.[nN][eE][tT][rR][cC]
+_[nN][eE][tT][rR][cC]
+.[nN][pP][mM][rR][cC]
+.[pP][yY][pP][iI][rR][cC]
+.[aA][wW][sS]/
+.[sS][sS][hH]/
+.[sS][eE][cC][rR][eE][tT][sS]/
+[sS][eE][cC][rR][eE][tT][sS]/
+[cC][rR][eE][dD][eE][nN][tT][iI][aA][lL][sS]/
+# Khóa API, mã truy cập và tài khoản dịch vụ
+*[aA][pP][iI][-_][kK][eE][yY]*
+*[aA][pP][iI][kK][eE][yY]*
+*[aA][pP][iI][-_][tT][oO][kK][eE][nN]*
+*[aA][cC][cC][eE][sS][sS][-_][tT][oO][kK][eE][nN]*
+*[rR][eE][fF][rR][eE][sS][hH][-_][tT][oO][kK][eE][nN]*
+*[aA][uU][tT][hH][-_][tT][oO][kK][eE][nN]*
+*[cC][lL][iI][eE][nN][tT][-_][sS][eE][cC][rR][eE][tT]*
+*[cC][rR][eE][dD][eE][nN][tT][iI][aA][lL]*.[jJ][sS][oO][nN]
+*[sS][eE][rR][vV][iI][cC][eE][-_][aA][cC][cC][oO][uU][nN][tT]*.[jJ][sS][oO][nN]
+*[sS][eE][rR][vV][iI][cC][eE][aA][cC][cC][oO][uU][nN][tT]*.[jJ][sS][oO][nN]
+*[fF][iI][rR][eE][bB][aA][sS][eE]-[aA][dD][mM][iI][nN][sS][dD][kK]*.[jJ][sS][oO][nN]
+[sS][eE][cC][rR][eE][tT]
+[sS][eE][cC][rR][eE][tT].*
+[sS][eE][cC][rR][eE][tT][sS]
+[sS][eE][cC][rR][eE][tT][sS].*
+[cC][rR][eE][dD][eE][nN][tT][iI][aA][lL]
+[cC][rR][eE][dD][eE][nN][tT][iI][aA][lL].*
+[cC][rR][eE][dD][eE][nN][tT][iI][aA][lL][sS]
+[cC][rR][eE][dD][eE][nN][tT][iI][aA][lL][sS].*
+[tT][oO][kK][eE][nN]
+[tT][oO][kK][eE][nN].*
+[tT][oO][kK][eE][nN][sS]
+[tT][oO][kK][eE][nN][sS].*
+[pP][aA][sS][sS][wW][oO][rR][dD]
+[pP][aA][sS][sS][wW][oO][rR][dD].*
+[pP][aA][sS][sS][wW][oO][rR][dD][sS]
+[pP][aA][sS][sS][wW][oO][rR][dD][sS].*
+
+# Khóa riêng và kho khóa
+*.[pP][eE][mM]
+*.[kK][eE][yY]
+*.[pP]12
+*.[pP][fF][xX]
+*.[pP][pP][kK]
+*.[jJ][kK][sS]
+*.[kK][eE][yY][sS][tT][oO][rR][eE]
+[iI][dD]_[rR][sS][aA]
+[iI][dD]_[dD][sS][aA]
+[iI][dD]_[eE][cC][dD][sS][aA]
+[iI][dD]_[eE][dD]25519
